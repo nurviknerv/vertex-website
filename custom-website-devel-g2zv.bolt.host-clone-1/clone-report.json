@@ -1,0 +1,13 @@
+{
+  "site": "https://custom-website-devel-g2zv.bolt.host/",
+  "mode": "entire",
+  "startedAt": "2026-12-11T06:02:30.986Z",
+  "completedAt": "2026-12-11T06:02:33.003Z",
+  "pagesDiscovered": 1,
+  "pagesDownloaded": 1,
+  "pagesSkipped": 0,
+  "assetsDownloaded": 3,
+  "assetsMissing": 0,
+  "bytes": 211814,
+  "errors": 0
+}
